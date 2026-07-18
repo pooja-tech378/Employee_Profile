@@ -81,7 +81,7 @@ cd <repository-folder>
 3. Run the Python file:
 
 ```bash
-python employee_info.py
+python main.py
 ```
 
 ## Learning Concepts Covered
